@@ -1,9 +1,8 @@
 ## License
 
-Simple Weather is a simple and compact front end for some of the
-[National Weather Service APIs](https://www.weather.gov/documentation/services-web-api).
+Mausam is a simple web-app for weather forecasts online.
 
-Copyright (C) 2023  Ahmad Tashfeen
+Copyright (C) 2027  Ahmad Tashfeen
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
